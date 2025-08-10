@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Course_filter/static/css/main.a064046b.css",
+    "main.js": "/Course_filter/static/js/main.12f1f9fa.js",
+    "static/js/453.ff48b795.chunk.js": "/Course_filter/static/js/453.ff48b795.chunk.js",
+    "index.html": "/Course_filter/index.html",
+    "main.a064046b.css.map": "/Course_filter/static/css/main.a064046b.css.map",
+    "main.12f1f9fa.js.map": "/Course_filter/static/js/main.12f1f9fa.js.map",
+    "453.ff48b795.chunk.js.map": "/Course_filter/static/js/453.ff48b795.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a064046b.css",
+    "static/js/main.12f1f9fa.js"
+  ]
+}
